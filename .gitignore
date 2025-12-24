@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+Flask_app1.txt
+phase2_app2.txt
+
+welcome.html
+profile.html
